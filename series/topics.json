@@ -1,0 +1,15 @@
+{"rules":"Each episode = a REAL, serious Moroccan everyday problem + a strong practical Moroccan solution (3 steps). Never trivial. Legal topics: general info only, no invented numbers/articles.",
+"episodes":[
+{"id":1,"topic":"إنذار بالإفراغ بسبب تأخر الكرا","status":"made"},
+{"id":2,"topic":"الباطرون طرد بلا تعويض","status":"todo"},
+{"id":3,"topic":"الكريدي كيبلعني: فوائد فوق فوائد","status":"todo"},
+{"id":4,"topic":"مصاريف مرض أو عملية والجيب خاوي","status":"todo"},
+{"id":5,"topic":"الدري ضعيف فالدراسة وما عندكش ثمن الساعات الإضافية","status":"todo"},
+{"id":6,"topic":"شاب بالديبلوم وما كاين خدمة","status":"todo"},
+{"id":7,"topic":"أرملة بلا دخل وعندها ولاد","status":"todo"},
+{"id":8,"topic":"ولد الدرب بدا كيدخن أو كيجرب المخدرات","status":"todo"},
+{"id":9,"topic":"الأم كبرات وما بقاتش قادرة على راسها","status":"todo"},
+{"id":10,"topic":"خيانة زوجية والبيت كيتهدم","status":"todo"},
+{"id":11,"topic":"التنمر فالمدرسة والدري كيرجع باكي","status":"todo"},
+{"id":12,"topic":"المهاجر كيحول الفلوس وما كيبقى ليه والو","status":"todo"}
+]}
