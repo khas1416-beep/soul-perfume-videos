@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-09",
+ "videos": [
+  {
+   "id": "rich-poor-mindset",
+   "title": "عقلية الغني وعقلية الفقير قدام نفس 1000 درهم",
+   "category": "money",
+   "status": "planned"
+  },
+  {
+   "id": "trust-everyone",
+   "title": "ما تيقش فكلشي: الصاحب اللي طلب السلف",
+   "category": "life",
+   "status": "planned"
+  },
+  {
+   "id": "zero-to-hero",
+   "title": "بدا بكروسة وولى عندو حانوت",
+   "category": "success",
+   "status": "planned"
+  }
+ ]
+}

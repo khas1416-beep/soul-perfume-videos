@@ -1,0 +1,165 @@
+{
+ "categories": {
+  "money": [
+   {
+    "id": "same-salary",
+    "title": "جوج بنفس الخلصة: علاش واحد غني والآخر فالكريدي؟"
+   },
+   {
+    "id": "rich-poor-mindset",
+    "title": "عقلية الغني وعقلية الفقير قدام نفس 1000 درهم"
+   },
+   {
+    "id": "business-killers",
+    "title": "3 أخطاء كيقتلو المشروع فالعام الأول"
+   },
+   {
+    "id": "start-from-zero",
+    "title": "كيفاش تبدا مشروع من الصفر بلا رأس مال كبير"
+   },
+   {
+    "id": "money-works",
+    "title": "تخدم على الفلوس ولا الفلوس تخدم عليك؟"
+   },
+   {
+    "id": "trade-secret",
+    "title": "سر التاجر اللي ما كيبيعش بالرخص"
+   },
+   {
+    "id": "save-vs-invest",
+    "title": "الفرق بين الادخار والاستثمار فقصة جوج خوت"
+   },
+   {
+    "id": "small-leaks",
+    "title": "المصاريف الصغيرة اللي كتنقب الجيب بلا ما تحس"
+   },
+   {
+    "id": "credit-trap",
+    "title": "الكريدي اللي بان ساهل… وولى سجن"
+   },
+   {
+    "id": "emergency-fund",
+    "title": "الفلوس ديال الطوارئ: نهار طاحت الطوموبيل"
+   }
+  ],
+  "life": [
+   {
+    "id": "trust-everyone",
+    "title": "ما تيقش فكلشي: الصاحب اللي طلب السلف"
+   },
+   {
+    "id": "time-value",
+    "title": "الوقت اللي ضيعتي ما كيرجعش: قصة الشيباني والساعة"
+   },
+   {
+    "id": "wrong-decision",
+    "title": "قرار واحد غلط بدل 10 سنين"
+   },
+   {
+    "id": "discipline",
+    "title": "الصبر والانضباط: الحجرة والقطرة"
+   },
+   {
+    "id": "appearance",
+    "title": "ما تحكمش على الناس من اللباس: الشيباني فالبنكة"
+   },
+   {
+    "id": "one-decision",
+    "title": "قرار واحد بدل الحياة ديالو"
+   },
+   {
+    "id": "phone-scam",
+    "title": "المكالمة: النصاب اللي كيلعب على الخوف"
+   },
+   {
+    "id": "procrastination",
+    "title": "غدا نبدا… والغدا ما جاش"
+   },
+   {
+    "id": "parents-time",
+    "title": "الوقت مع الوالدين قبل ما يفوت"
+   },
+   {
+    "id": "health-wealth",
+    "title": "خسر صحتو باش يجمع الفلوس… ودابا كيخلص باش يرجعها"
+   }
+  ],
+  "success": [
+   {
+    "id": "zero-to-hero",
+    "title": "بدا بكروسة وولى عندو حانوت"
+   },
+   {
+    "id": "failed-many",
+    "title": "طاح 5 المرات وفالسادسة نجح"
+   },
+   {
+    "id": "mocked",
+    "title": "ضحكو عليه فالحومة… ومن بعد ولاو خدامين عندو"
+   },
+   {
+    "id": "two-traders",
+    "title": "جوج تجار بنفس الرأسمال: واحد كبر وواحد سد"
+   },
+   {
+    "id": "poverty-freedom",
+    "title": "من الفقر للاستقلال المالي خطوة بخطوة"
+   },
+   {
+    "id": "learn-skill",
+    "title": "تعلم حرفة فالليل وبدل حياتو"
+   },
+   {
+    "id": "customer-first",
+    "title": "الكليان ديما كيرجع عند اللي احترمو"
+   },
+   {
+    "id": "small-steps",
+    "title": "خطوة صغيرة كل نهار"
+   }
+  ],
+  "psychology": [
+   {
+    "id": "fake-friend",
+    "title": "كيفاش تعرف الصاحب المزيف"
+   },
+   {
+    "id": "exploited",
+    "title": "علاش كيستغلوك بعض الناس؟"
+   },
+   {
+    "id": "manipulation",
+    "title": "علامات التلاعب النفسي فالخدمة"
+   },
+   {
+    "id": "negative-people",
+    "title": "كيفاش تتعامل مع الناس السلبيين"
+   },
+   {
+    "id": "love-vs-interest",
+    "title": "الحب الحقيقي ولا المصلحة؟"
+   },
+   {
+    "id": "silence-power",
+    "title": "قوة السكات فالنقاش"
+   },
+   {
+    "id": "say-no",
+    "title": "تعلم تقول لا بلا ما تحس بالذنب"
+   },
+   {
+    "id": "confidence",
+    "title": "الثقة فالنفس: النهار اللي هضر فالاجتماع"
+   }
+  ]
+ },
+ "rules": [
+  "30s, 1080x1920, 60fps",
+  "hook 0-3s, problem 3-10, conflict 10-20, twist 20-27, message 27-30",
+  "Ezzine voice (ElevenLabs via Speko) — never change",
+  "no invented statistics or 'true story' claims",
+  "no misleading financial or psychological claims",
+  "each video: new look (palette, sets, camera, transitions, music)",
+  "never publish without the owner's approval"
+ ]
+}
