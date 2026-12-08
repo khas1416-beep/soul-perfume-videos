@@ -1,53 +1,64 @@
 {
- "rules": "FIFO: كل ساعتين (9:00 → 23:00 بتوقيت المغرب) كيتنشر أول فيديو status=ready. ما يتنشرش نفس الفيديو جوج مرات.",
- "videos": [
-  {
-   "id": "salary",
-   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/salary.mp4",
-   "cover": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/salary_cover.jpg",
-   "title": "جوج بنفس الخلصة… علاش واحد ولى غني والآخر غارق فالكريدي؟ 🤯",
-   "caption": "كريم وسمير خدامين فنفس الشركة وكياخدو نفس الخلصة. كريم كيصرف الأول وكيخلي اللي بقا… سمير كيخلص راسو هو الأول. شوف آش وقع ملي الشركة سدات 👀 الغنى ماشي شحال كتربح… الغنى هو شحال كتخلي ليك. واش نتا بحال كريم ولا بحال سمير؟ 👇",
-   "status": "published",
-   "results": {
-    "youtube": "ok https://youtube.com/shorts/8AM3cYOU3XQ (YouTube Studio, 2026-12-08 16:45)",
-    "instagram": "ok https://www.instagram.com/soulperfumers/ (media id 18129202412305048)",
-    "facebook": "ok https://www.facebook.com/113613858378728_1120834931001539 (reel video id 2359792031482664)",
-    "tiktok": "waiting_post_now (Windsor refused: publishing scope not authorized; Picsart preview opened for @soul.comedy4)",
-    "hashtags": "#المغرب #تحفيز #الادخار #فلوس #fyp"
-   },
-   "published_at": "2026-12-08 17:00 (Africa/Casablanca)"
-  },
-  {
-   "id": "almokalama",
-   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/almokalama.mp4",
-   "cover": "",
-   "title": "المكالمة اللي كانت غادي تخسرني 5000 درهم 😱",
-   "caption": "عيطو ليه وقالو ليه ولدك دار أكسيدون وخاصو عملية دابا… وجرا للوكالة باش يصيفط الفلوس. ولكن النهاية ما كانش حد متوقعها 👀 قبل ما تصيفط حتى درهم، عيط للشخص نيشان. بارطاجي مع واليديك، يقدر ينقذهم ❤️",
-   "status": "published",
-   "results": {
-    "youtube": "ok https://youtube.com/shorts/OA4CSrYzodg (علني، 2026-12-08 21:25 Africa/Casablanca)",
-    "instagram": "ok https://www.instagram.com/soulperfumers/ (media id 18067091474533765)",
-    "facebook": "ok https://www.facebook.com/113613858378728_1120931397658559 (reel video id 2062662267770113)",
-    "tiktok": "waiting_post_now (Windsor refused: publishing scope not authorized; Picsart preview opened for @soul.comedy4)",
-    "hashtags": "#المغرب #احتيال #نصب #توعية #fyp"
-   },
-   "published_at": "2026-12-08 19:00 (Africa/Casablanca)"
-  },
-  {
-   "id": "sahab",
-   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/sahab.mp4",
-   "cover": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/sahab_cover.jpg",
-   "title": "20 صاحب… ونهار طاح ما بقا حتى واحد! 💔",
-   "caption": "ياسين كان محاط بالصحاب فكل بلاصة، وحمزة ديما كيقول ليه «أنا معاك». نهار تهرسات ليه رجلو، حتى واحد ما جاوب… حتى دق الباب رضا، الصاحب اللي ياسين نساه. ولكن المفاجأة كانت فالتيليفون ديالو 📱 واش نتا كتعرف الصاحب الحقيقي… ولا نتا هو الصاحب الحقيقي لشي حد؟ 👇",
-   "status": "ready"
-  },
-  {
-   "id": "karrossa",
-   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/karrossa.mp4",
-   "cover": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/karrossa_cover.jpg",
-   "title": "الحومة كاملة ضحكات على الكروسة… والنهاية ما توقعهاش حتى واحد 🔑",
-   "caption": "عمر بدا بكروسة ديال البطاطا قدام حانوت الحاج، والحاج كل صباح كيقول ليه «هادي لعب». الشتا، الشمس، وحتى نهار داو ليه الكروسة ورجع للصفر… ولكن شكون اللي كان كيتفرج فيه؟ واش عمرك ضحكو عليك فشي حاجة بديتيها وكملتي؟",
-   "status": "ready"
-  }
- ]
+  "rules": "FIFO: كل ساعتين (9:00 → 23:00 بتوقيت المغرب) كيتنشر أول فيديو status=ready. ما يتنشرش نفس الفيديو جوج مرات.",
+  "videos": [
+    {
+      "id": "salary",
+      "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/salary.mp4",
+      "cover": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/salary_cover.jpg",
+      "title": "جوج بنفس الخلصة… علاش واحد ولى غني والآخر غارق فالكريدي؟ 🤯",
+      "caption": "كريم وسمير خدامين فنفس الشركة وكياخدو نفس الخلصة. كريم كيصرف الأول وكيخلي اللي بقا… سمير كيخلص راسو هو الأول. شوف آش وقع ملي الشركة سدات 👀 الغنى ماشي شحال كتربح… الغنى هو شحال كتخلي ليك. واش نتا بحال كريم ولا بحال سمير؟ 👇",
+      "status": "published",
+      "results": {
+        "youtube": "ok https://youtube.com/shorts/8AM3cYOU3XQ (YouTube Studio, 2026-12-08 16:45)",
+        "instagram": "ok https://www.instagram.com/soulperfumers/ (media id 18129202412305048)",
+        "facebook": "ok https://www.facebook.com/113613858378728_1120834931001539 (reel video id 2359792031482664)",
+        "tiktok": "waiting_post_now (Windsor refused: publishing scope not authorized; Picsart preview opened for @soul.comedy4)",
+        "hashtags": "#المغرب #تحفيز #الادخار #فلوس #fyp"
+      },
+      "published_at": "2026-12-08 17:00 (Africa/Casablanca)"
+    },
+    {
+      "id": "almokalama",
+      "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/almokalama.mp4",
+      "cover": "",
+      "title": "المكالمة اللي كانت غادي تخسرني 5000 درهم 😱",
+      "caption": "عيطو ليه وقالو ليه ولدك دار أكسيدون وخاصو عملية دابا… وجرا للوكالة باش يصيفط الفلوس. ولكن النهاية ما كانش حد متوقعها 👀 قبل ما تصيفط حتى درهم، عيط للشخص نيشان. بارطاجي مع واليديك، يقدر ينقذهم ❤️",
+      "status": "published",
+      "results": {
+        "youtube": "ok https://youtube.com/shorts/OA4CSrYzodg (علني، 2026-12-08 21:25 Africa/Casablanca)",
+        "instagram": "ok https://www.instagram.com/soulperfumers/ (media id 18067091474533765)",
+        "facebook": "ok https://www.facebook.com/113613858378728_1120931397658559 (reel video id 2062662267770113)",
+        "tiktok": "waiting_post_now (Windsor refused: publishing scope not authorized; Picsart preview opened for @soul.comedy4)",
+        "hashtags": "#المغرب #احتيال #نصب #توعية #fyp"
+      },
+      "published_at": "2026-12-08 19:00 (Africa/Casablanca)"
+    },
+    {
+      "id": "sahab",
+      "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/sahab.mp4",
+      "cover": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/sahab_cover.jpg",
+      "title": "20 صاحب… ونهار طاح ما بقا حتى واحد! 💔",
+      "caption": "ياسين كان محاط بالصحاب فكل بلاصة، وحمزة ديما كيقول ليه «أنا معاك». نهار تهرسات ليه رجلو، حتى واحد ما جاوب… حتى دق الباب رضا، الصاحب اللي ياسين نساه. ولكن المفاجأة كانت فالتيليفون ديالو 📱 واش نتا كتعرف الصاحب الحقيقي… ولا نتا هو الصاحب الحقيقي لشي حد؟ 👇",
+      "status": "published",
+      "title_final": "عندك بزاف ديال الصحاب؟ شوف شنو وقع نهار طاح 😳",
+      "caption_final": "الصحاب الحقيقيين كيبانو غير فوقت الشدة 💔 ياسين كان عندو 20 صاحب، وحمزة ديما كيقول ليه «أنا معاك»… ونهار تهرسات ليه رجلو، حتى واحد ما جاوب. حتى دق الباب شي واحد ما كانش فالحساب 👀\n\nواش نتا عندك صاحب حقيقي؟ منشني عليه فالكومنتير 👇\nسجل الفيديو وبارطاجيه ❤️",
+      "hashtags": "#المغرب #maroc #اكسبلور #الصداقة #صحاب",
+      "published_at": "2026-12-08 20:58 (Africa/Casablanca)",
+      "results": {
+        "youtube": "waiting_pc",
+        "instagram": "ok https://www.instagram.com/soulperfumers/ (media id 18134986378697851)",
+        "facebook": "ok https://www.facebook.com/113613858378728_1121019524316413 (reel video id 1650930562919644)",
+        "tiktok": "waiting_post_now (Picsart preview opened for @soul.comedy4)",
+        "hashtags": "#المغرب #maroc #اكسبلور #الصداقة #صحاب"
+      }
+    },
+    {
+      "id": "karrossa",
+      "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/karrossa.mp4",
+      "cover": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/stickman/karrossa_cover.jpg",
+      "title": "الحومة كاملة ضحكات على الكروسة… والنهاية ما توقعهاش حتى واحد 🔑",
+      "caption": "عمر بدا بكروسة ديال البطاطا قدام حانوت الحاج، والحاج كل صباح كيقول ليه «هادي لعب». الشتا، الشمس، وحتى نهار داو ليه الكروسة ورجع للصفر… ولكن شكون اللي كان كيتفرج فيه؟ واش عمرك ضحكو عليك فشي حاجة بديتيها وكملتي؟",
+      "status": "ready"
+    }
+  ]
 }
