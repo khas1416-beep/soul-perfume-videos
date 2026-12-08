@@ -9,6 +9,7 @@ import { LastTrainP3A, LT3A_TOTAL } from "./stories/last-train/LastTrainP3A";
 import { LastTrainP3B, LT3B_TOTAL } from "./stories/last-train/LastTrainP3B";
 
 import { Salary, SAL_DURATION, SalaryCover } from "./salary/Salary";
+import { Sahab, SAH_DURATION, SahabCover } from "./sahab/Sahab";
 import { Almokalama, DURATION as ALM_DUR } from "./almokalama/Video";
 import { Video as SoulTest, DURATION as SoulTest_DURATION } from "./soul-test/Video";
 /** Every episode is a 1080x1920 (9:16) composition at 30 fps. Add new episodes here. */
@@ -37,5 +38,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="Almokalama" component={Almokalama} durationInFrames={ALM_DUR} fps={60} width={1080} height={1920} />
       <Composition id="Salary" component={Salary} durationInFrames={SAL_DURATION} fps={60} width={1080} height={1920} />
       <Still id="SalaryCover" component={SalaryCover} width={1080} height={1920} />
+      <Composition id="Sahab" component={Sahab} durationInFrames={SAH_DURATION} fps={60} width={1080} height={1920} />
+      <Still id="SahabCover" component={SahabCover} width={1080} height={1920} />
     </>
 );
