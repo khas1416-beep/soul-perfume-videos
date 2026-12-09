@@ -14,6 +14,7 @@ import { Karrossa, KAR_DURATION, KarrossaCover } from "./karrossa/Karrossa";
 import { Tasleef, TAS_DURATION, TasleefCover } from "./tasleef/Tasleef";
 import { Alf, ALF_DURATION, AlfCover } from "./alf/Alf";
 import { La, LA_DURATION, LaCover } from "./la/La";
+import { Tayha, TAY_DURATION, TayhaCover } from "./tayha/Tayha";
 import { Almokalama, DURATION as ALM_DUR } from "./almokalama/Video";
 import { Video as SoulTest, DURATION as SoulTest_DURATION } from "./soul-test/Video";
 /** Every episode is a 1080x1920 (9:16) composition at 30 fps. Add new episodes here. */
@@ -52,5 +53,7 @@ export const RemotionRoot: React.FC = () => (
       <Still id="AlfCover" component={AlfCover} width={1080} height={1920} />
       <Composition id="La" component={La} durationInFrames={LA_DURATION} fps={60} width={1080} height={1920} />
       <Still id="LaCover" component={LaCover} width={1080} height={1920} />
+      <Composition id="Tayha" component={Tayha} durationInFrames={TAY_DURATION} fps={60} width={1080} height={1920} />
+      <Still id="TayhaCover" component={TayhaCover} width={1080} height={1920} />
     </>
 );
