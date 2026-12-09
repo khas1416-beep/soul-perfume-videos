@@ -11,6 +11,7 @@ import { LastTrainP3B, LT3B_TOTAL } from "./stories/last-train/LastTrainP3B";
 import { Salary, SAL_DURATION, SalaryCover } from "./salary/Salary";
 import { Sahab, SAH_DURATION, SahabCover } from "./sahab/Sahab";
 import { Karrossa, KAR_DURATION, KarrossaCover } from "./karrossa/Karrossa";
+import { Tasleef, TAS_DURATION, TasleefCover } from "./tasleef/Tasleef";
 import { Almokalama, DURATION as ALM_DUR } from "./almokalama/Video";
 import { Video as SoulTest, DURATION as SoulTest_DURATION } from "./soul-test/Video";
 /** Every episode is a 1080x1920 (9:16) composition at 30 fps. Add new episodes here. */
@@ -43,5 +44,7 @@ export const RemotionRoot: React.FC = () => (
       <Still id="SahabCover" component={SahabCover} width={1080} height={1920} />
       <Composition id="Karrossa" component={Karrossa} durationInFrames={KAR_DURATION} fps={60} width={1080} height={1920} />
       <Still id="KarrossaCover" component={KarrossaCover} width={1080} height={1920} />
+      <Composition id="Tasleef" component={Tasleef} durationInFrames={TAS_DURATION} fps={60} width={1080} height={1920} />
+      <Still id="TasleefCover" component={TasleefCover} width={1080} height={1920} />
     </>
 );
