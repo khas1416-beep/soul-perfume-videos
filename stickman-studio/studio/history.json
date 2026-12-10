@@ -69,6 +69,13 @@
    "title": "الكيسة",
    "file": "stickman/kissa.mp4",
    "status": "awaiting approval"
+  },
+  {
+   "id": "mocked",
+   "date": "2026-12-10",
+   "title": "الضحكة",
+   "file": "stickman/dahka.mp4",
+   "status": "awaiting approval"
   }
  ]
 }

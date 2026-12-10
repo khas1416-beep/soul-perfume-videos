@@ -17,6 +17,7 @@ import { La, LA_DURATION, LaCover } from "./la/La";
 import { Tayha, TAY_DURATION, TayhaCover } from "./tayha/Tayha";
 import { Saa, SAA_DURATION, SaaCover } from "./saa/Saa";
 import { Kissa, KIS_DURATION, KissaCover } from "./kissa/Kissa";
+import { Dahka, DAH_DURATION, DahkaCover } from "./dahka/Dahka";
 import { Almokalama, DURATION as ALM_DUR } from "./almokalama/Video";
 import { Video as SoulTest, DURATION as SoulTest_DURATION } from "./soul-test/Video";
 /** Every episode is a 1080x1920 (9:16) composition at 30 fps. Add new episodes here. */
@@ -61,5 +62,7 @@ export const RemotionRoot: React.FC = () => (
       <Still id="SaaCover" component={SaaCover} width={1080} height={1920} />
       <Composition id="Kissa" component={Kissa} durationInFrames={KIS_DURATION} fps={60} width={1080} height={1920} />
       <Still id="KissaCover" component={KissaCover} width={1080} height={1920} />
+      <Composition id="Dahka" component={Dahka} durationInFrames={DAH_DURATION} fps={60} width={1080} height={1920} />
+      <Still id="DahkaCover" component={DahkaCover} width={1080} height={1920} />
     </>
 );
