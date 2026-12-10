@@ -20,6 +20,7 @@ import { Kissa, KIS_DURATION, KissaCover } from "./kissa/Kissa";
 import { Dahka, DAH_DURATION, DahkaCover } from "./dahka/Dahka";
 import { Safha, SAF_DURATION, SafhaCover } from "./safha/Safha";
 import { Kennach, KEN_DURATION, KennachCover } from "./kennach/Kennach";
+import { Achra, ACH_DURATION, AchraCover } from "./achra/Achra";
 import { Almokalama, DURATION as ALM_DUR } from "./almokalama/Video";
 import { Video as SoulTest, DURATION as SoulTest_DURATION } from "./soul-test/Video";
 /** Every episode is a 1080x1920 (9:16) composition at 30 fps. Add new episodes here. */
@@ -70,5 +71,7 @@ export const RemotionRoot: React.FC = () => (
       <Still id="SafhaCover" component={SafhaCover} width={1080} height={1920} />
       <Composition id="Kennach" component={Kennach} durationInFrames={KEN_DURATION} fps={60} width={1080} height={1920} />
       <Still id="KennachCover" component={KennachCover} width={1080} height={1920} />
+      <Composition id="Achra" component={Achra} durationInFrames={ACH_DURATION} fps={60} width={1080} height={1920} />
+      <Still id="AchraCover" component={AchraCover} width={1080} height={1920} />
     </>
 );
