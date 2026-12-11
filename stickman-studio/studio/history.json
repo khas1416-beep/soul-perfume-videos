@@ -118,6 +118,13 @@
       "title": "الخدمة",
       "file": "stickman/khedma.mp4",
       "status": "awaiting approval"
+    },
+    {
+      "id": "discipline",
+      "date": "2026-12-11",
+      "title": "حرف واحد",
+      "file": "stickman/harf.mp4",
+      "status": "awaiting approval"
     }
   ]
 }
