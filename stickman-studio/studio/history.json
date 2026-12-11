@@ -1,109 +1,116 @@
 {
- "done": [
-  {
-   "id": "phone-scam",
-   "date": "2026-12-08",
-   "title": "المكالمة",
-   "file": "out/SOUL-Almokalama-45s-60fps.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "same-salary",
-   "date": "2026-12-08",
-   "title": "نفس الخلصة",
-   "file": "out/SOUL-Salary-30s-60fps.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "fake-friend",
-   "date": "2026-12-08",
-   "title": "الصاحب",
-   "file": "stickman/sahab.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "zero-to-hero",
-   "date": "2026-12-08",
-   "title": "الكروسة",
-   "file": "stickman/karrossa.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "trust-everyone",
-   "date": "2026-12-09",
-   "title": "السلف",
-   "file": "stickman/tasleef.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "rich-poor-mindset",
-   "date": "2026-12-09",
-   "title": "الألف",
-   "file": "stickman/alf.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "exploited",
-   "date": "2026-12-09",
-   "title": "لا",
-   "file": "stickman/la.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "failed-many",
-   "date": "2026-12-09",
-   "title": "الطيحة",
-   "file": "stickman/tayha.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "time-value",
-   "date": "2026-12-09",
-   "title": "الساعة",
-   "file": "stickman/saa.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "business-killers",
-   "date": "2026-12-09",
-   "title": "الكيسة",
-   "file": "stickman/kissa.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "mocked",
-   "date": "2026-12-10",
-   "title": "الضحكة",
-   "file": "stickman/dahka.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "manipulation",
-   "date": "2026-12-10",
-   "title": "الصفحة 7",
-   "file": "stickman/safha.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "start-from-zero",
-   "date": "2026-12-10",
-   "title": "الكناش",
-   "file": "stickman/kennach.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "wrong-decision",
-   "date": "2026-12-10",
-   "title": "عشرة ثواني",
-   "file": "stickman/achra.mp4",
-   "status": "awaiting approval"
-  },
-  {
-   "id": "two-traders",
-   "date": "2026-12-11",
-   "title": "الميزان",
-   "file": "stickman/mizan.mp4",
-   "status": "awaiting approval"
-  }
- ]
+  "done": [
+    {
+      "id": "phone-scam",
+      "date": "2026-12-08",
+      "title": "المكالمة",
+      "file": "out/SOUL-Almokalama-45s-60fps.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "same-salary",
+      "date": "2026-12-08",
+      "title": "نفس الخلصة",
+      "file": "out/SOUL-Salary-30s-60fps.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "fake-friend",
+      "date": "2026-12-08",
+      "title": "الصاحب",
+      "file": "stickman/sahab.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "zero-to-hero",
+      "date": "2026-12-08",
+      "title": "الكروسة",
+      "file": "stickman/karrossa.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "trust-everyone",
+      "date": "2026-12-09",
+      "title": "السلف",
+      "file": "stickman/tasleef.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "rich-poor-mindset",
+      "date": "2026-12-09",
+      "title": "الألف",
+      "file": "stickman/alf.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "exploited",
+      "date": "2026-12-09",
+      "title": "لا",
+      "file": "stickman/la.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "failed-many",
+      "date": "2026-12-09",
+      "title": "الطيحة",
+      "file": "stickman/tayha.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "time-value",
+      "date": "2026-12-09",
+      "title": "الساعة",
+      "file": "stickman/saa.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "business-killers",
+      "date": "2026-12-09",
+      "title": "الكيسة",
+      "file": "stickman/kissa.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "mocked",
+      "date": "2026-12-10",
+      "title": "الضحكة",
+      "file": "stickman/dahka.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "manipulation",
+      "date": "2026-12-10",
+      "title": "الصفحة 7",
+      "file": "stickman/safha.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "start-from-zero",
+      "date": "2026-12-10",
+      "title": "الكناش",
+      "file": "stickman/kennach.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "wrong-decision",
+      "date": "2026-12-10",
+      "title": "عشرة ثواني",
+      "file": "stickman/achra.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "two-traders",
+      "date": "2026-12-11",
+      "title": "الميزان",
+      "file": "stickman/mizan.mp4",
+      "status": "awaiting approval"
+    },
+    {
+      "id": "negative-people",
+      "date": "2026-12-11",
+      "title": "الصوت",
+      "file": "stickman/sout.mp4",
+      "status": "awaiting approval"
+    }
+  ]
 }
