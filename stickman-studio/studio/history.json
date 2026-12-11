@@ -97,6 +97,13 @@
    "title": "عشرة ثواني",
    "file": "stickman/achra.mp4",
    "status": "awaiting approval"
+  },
+  {
+   "id": "two-traders",
+   "date": "2026-12-11",
+   "title": "الميزان",
+   "file": "stickman/mizan.mp4",
+   "status": "awaiting approval"
   }
  ]
 }
