@@ -111,6 +111,13 @@
       "title": "الصوت",
       "file": "stickman/sout.mp4",
       "status": "awaiting approval"
+    },
+    {
+      "id": "money-works",
+      "date": "2026-12-11",
+      "title": "الخدمة",
+      "file": "stickman/khedma.mp4",
+      "status": "awaiting approval"
     }
   ]
 }
