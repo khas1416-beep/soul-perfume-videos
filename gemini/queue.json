@@ -79,7 +79,12 @@
   "id": "sarout",
   "date": "2026-12-12",
   "slot": "00:00",
-  "status": "generating",
-  "publisher_note": "الجلسة session_01Jmvht8Ef67hAPKvqnWU4h9 كتصاوبو وغادي تنشرو على 23:55 UTC. ما تصاوبش وما تنشرش من تشغيل آخر."
+  "status": "waiting_file",
+  "publisher_note": "الجلسة session_01Jmvht8Ef67hAPKvqnWU4h9 كتصاوبو وغادي تنشرو على 23:55 UTC. ما تصاوبش وما تنشرش من تشغيل آخر.",
+  "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/sarout.mp4",
+  "title": "كل شهر كيقطع ليه من الخلصة… وعلاش؟ 😳",
+  "caption": "صانع نجار ففاس والمعلم ديالو… قصة بالدارجة المغربية على الخدمة والعلاقة مع الباطرون 😳\nياسين عيا من المعلم إدريس اللي كل شهر كينقص ليه من الخلصة.\nونهار قرر يمشي، المعلم ما شدّوش… عطاه حاجة ما توقعهاش.\nوانت، شكون المعلم اللي تعلمتي على يدو شي حاجة؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #maroc #اكسبلور #الخدمة #النجارة",
+  "gemini_chat": "https://gemini.google.com/u/1/app/0e48c182d4b3731b",
+  "notes": "30s (3 clips); khas1416 limit reached before clip 4."
  }
 ]
