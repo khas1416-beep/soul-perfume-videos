@@ -23,5 +23,15 @@
       "tiktok": "waiting_post_now (Picsart preview opened for @soul.comedy4)"
     },
     "published_at": "2026-12-10 21:07 Africa/Casablanca"
+  },
+  {
+    "id": "jar6",
+    "date": "2026-12-12",
+    "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/jar6.mp4",
+    "title": "كل نهار كيدق عليه فالستة… وعلاش؟ 😳",
+    "caption": "الجار المزعج اللي كيدق عليك كل صباح… قصة بالدارجة المغربية على الجار الطيب والوفاء 😳\nيوسف عيا من با ابراهيم اللي كل نهار مع الستة كيطلب السكر.\nونهار ما دقش، يوسف مشى يقلب عليه… وسمع شي حاجة ما توقعهاش.\nوانت، شكون الجار اللي ما كتنساش خيرو؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #maroc #اكسبلور #الجار #قصص_مغربية",
+    "status": "waiting_file",
+    "gemini_chat": "https://gemini.google.com/u/2/app/d7970a2c9e8a129b",
+    "notes": "40s ready in Gemini (abidmazari736). Needs the mp4 from the user (attach in session or Downloads access). Then: remove stray on-screen text around 21-23s, add SOUL PERFUME logo, commit jar6.mp4, publish not before 11:55."
   }
 ]
