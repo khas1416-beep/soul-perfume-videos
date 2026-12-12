@@ -64,9 +64,15 @@
   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/konnach.mp4",
   "title": "ضحك على الحمال… حتى حل الكناش ديالو 📓",
   "caption": "حمال فالجملة وكيكتب كلشي فكناش… قصة بالدارجة المغربية على الخدمة والنجاح 📓\nالحاج كان كيضحك على موسى قدام الناس.\nونهار طاح فمشكل كبير، ما لقى حدو غير هو.\nوانت، واش شي نهار ستهزأو بيك وبنتي ليهم الحقيقة؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #maroc #اكسبلور #النجاح #الخدمة",
-  "status": "ready",
+  "status": "published_ig_fb_youtube; tiktok waiting_user_yes",
   "gemini_chat": "https://gemini.google.com/u/1/app/2975ab7d9cb3a6e8",
   "notes": "30s (3 clips); khas1416 limit reached before clip 4.",
-  "publisher_note": "الملف واجد. الجلسة session_01Jmvht8Ef67hAPKvqnWU4h9 غادي تنشرو على 20:55 UTC. ما تصاوبش وما تنشرش من تشغيل آخر، باش ما يتكررش. إلا من بعد 21:15 UTC مازال status=ready، تقدر تنشرو بعد ما تتأكد من المنصات."
+  "results": {
+   "instagram": "ok media id 18142210783629335",
+   "facebook": "ok post 113613858378728_1125436217208077 (reel video id 977643935286653)",
+   "youtube": "ok https://youtube.com/shorts/4X3SbgpbJQo (علني)",
+   "tiktok": "waiting for the user's yes in chat"
+  },
+  "published_at": "2026-12-12 21:05 Africa/Casablanca"
  }
 ]
