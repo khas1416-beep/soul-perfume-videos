@@ -26,6 +26,7 @@ import { Sout, SOUT_DURATION, SoutCover } from "./sout/Sout";
 import { Khedma, KHEDMA_DURATION, KhedmaCover } from "./khedma/Khedma";
 import { Harf, HARF_DURATION, HarfCover } from "./harf/Harf";
 import { Rokhs, ROKHS_DURATION, RokhsCover } from "./rokhs/Rokhs";
+import { Libas, LIBAS_DURATION, LibasCover } from "./libas/Libas";
 import { Almokalama, DURATION as ALM_DUR } from "./almokalama/Video";
 import { Video as SoulTest, DURATION as SoulTest_DURATION } from "./soul-test/Video";
 /** Every episode is a 1080x1920 (9:16) composition at 30 fps. Add new episodes here. */
@@ -88,5 +89,7 @@ export const RemotionRoot: React.FC = () => (
       <Still id="HarfCover" component={HarfCover} width={1080} height={1920} />
       <Composition id="Rokhs" component={Rokhs} durationInFrames={ROKHS_DURATION} fps={60} width={1080} height={1920} />
       <Still id="RokhsCover" component={RokhsCover} width={1080} height={1920} />
+      <Composition id="Libas" component={Libas} durationInFrames={LIBAS_DURATION} fps={60} width={1080} height={1920} />
+      <Still id="LibasCover" component={LibasCover} width={1080} height={1920} />
     </>
 );

@@ -132,6 +132,13 @@
       "title": "الرخص",
       "file": "stickman/rokhs.mp4",
       "status": "awaiting approval"
+    },
+    {
+      "id": "appearance",
+      "date": "2026-12-12",
+      "title": "اللباس",
+      "file": "stickman/libas.mp4",
+      "status": "awaiting approval"
     }
   ]
 }
