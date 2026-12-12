@@ -125,6 +125,13 @@
       "title": "حرف واحد",
       "file": "stickman/harf.mp4",
       "status": "awaiting approval"
+    },
+    {
+      "id": "trade-secret",
+      "date": "2026-12-12",
+      "title": "الرخص",
+      "file": "stickman/rokhs.mp4",
+      "status": "awaiting approval"
     }
   ]
 }
