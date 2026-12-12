@@ -1,3 +1,11 @@
 [
- {"id":"compilation1","date":"2026-12-12","one_off":true,"file":"gemini/compilation1.mp4","youtube":"https://youtu.be/BNfoOvAKKXk","status":"youtube_published (public, Videos tab) 2026-12-12 19:25 Africa/Casablanca, at the user's request"}
+ {
+  "id": "compilation1",
+  "date": "2026-12-12",
+  "one_off": true,
+  "file": "gemini/compilation1.mp4",
+  "youtube": "https://youtu.be/BNfoOvAKKXk",
+  "status": "youtube_published (public, Videos tab) 2026-12-12 19:25 Africa/Casablanca, at the user's request",
+  "checked": "2026-12-12 21:20 Africa/Casablanca: public, no restriction notice in Studio"
+ }
 ]
