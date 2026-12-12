@@ -39,5 +39,15 @@
       "tiktok": "ok https://www.tiktok.com/@soul.comedy4/video/7718353492087213318"
     },
     "published_at": "2026-12-12 09:58 Africa/Casablanca"
+  },
+  {
+    "id": "sardine",
+    "date": "2026-12-12",
+    "slot": "18:00",
+    "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/sardine.mp4",
+    "title": "رمى ليه السردين قدام الناس… وطلع شكون؟ 😳",
+    "caption": "من عربة سردين فالصويرة… قصة بالدارجة المغربية على الكفاح والنجاح 😳\nكل كلمة قاصحة سمعها أنس كانت غادي تحبسو… ولكن هو قرر يعاود.\nوالشيباني اللي جرحو كان مخبي سر ما توقعوش.\nوانت، شكون اللي قال ليك الحقيقة وخلاك تزيد القدام؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #maroc #اكسبلور #النجاح #قصص_مغربية",
+    "status": "waiting_file",
+    "gemini_chat": "https://gemini.google.com/u/2/app/678a726181f5ef04"
   }
 ]
