@@ -79,12 +79,18 @@
   "id": "sarout",
   "date": "2026-12-12",
   "slot": "00:00",
-  "status": "waiting_file",
-  "publisher_note": "الجلسة session_01Jmvht8Ef67hAPKvqnWU4h9 كتصاوبو وغادي تنشرو على 23:55 UTC. ما تصاوبش وما تنشرش من تشغيل آخر.",
+  "status": "published_ig_fb_youtube; tiktok waiting_user_yes",
   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/sarout.mp4",
   "title": "كل شهر كيقطع ليه من الخلصة… وعلاش؟ 😳",
   "caption": "صانع نجار ففاس والمعلم ديالو… قصة بالدارجة المغربية على الخدمة والعلاقة مع الباطرون 😳\nياسين عيا من المعلم إدريس اللي كل شهر كينقص ليه من الخلصة.\nونهار قرر يمشي، المعلم ما شدّوش… عطاه حاجة ما توقعهاش.\nوانت، شكون المعلم اللي تعلمتي على يدو شي حاجة؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #maroc #اكسبلور #الخدمة #النجارة",
   "gemini_chat": "https://gemini.google.com/u/1/app/0e48c182d4b3731b",
-  "notes": "30s (3 clips); khas1416 limit reached before clip 4."
+  "notes": "30s (3 clips); khas1416 limit reached before clip 4.",
+  "results": {
+   "instagram": "ok media id 18011672043007030",
+   "facebook": "ok post 113613858378728_1125999650485067 (reel video id 1140784728573758)",
+   "youtube": "ok (علني) Shorts 13/12/2026",
+   "tiktok": "waiting for the user's yes in chat"
+  },
+  "published_at": "2026-12-13 09:35 Africa/Casablanca (late: file received in the morning)"
  }
 ]
