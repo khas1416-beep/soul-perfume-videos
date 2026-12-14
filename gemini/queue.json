@@ -147,13 +147,18 @@
   "id": "sini",
   "date": "2026-12-14",
   "slot": "21:00",
-  "status": "ready",
-  "publisher_note": "reserved by session_01Jmvht7vtFrPKeCqWtW3xeC at the user's request (21:00 slot of 14/12). Do not produce or publish from another session.",
-  "results": {},
+  "status": "published_ig_fb_youtube_tiktok",
+  "results": {
+   "instagram": "ok media id 18062065964806095",
+   "facebook": "ok post 113613858378728_1127656490319383 (reel video id 1170591715837405)",
+   "youtube": "ok https://youtube.com/shorts/DGPRpBCjDSQ (علني)",
+   "tiktok": "ok published via Picsart (postId 6b205809cbc132cf1688e596)"
+  },
   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/sini.mp4",
   "title": "سيني دابا… ولا غدا ما تجيش! 😳",
   "caption": "المدير فرض عليه يسيني على ورقة مزورة… قصة بالدارجة المغربية على الخدمة والكرامة 😳\nعادل عندو بنتو مريضة ومحتاج للخلصة، ولكن الورقة اللي قدامو ماشي حلال.\nقالها وجمع حوايجو… وما عرفش شكون اللي كان كيسمع.\nوانت، لو كنتي فبلاصتو واش غادي تسيني؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الخدمة #الحلال",
   "gemini_chat": "https://gemini.google.com/app/882856907092ecab",
-  "notes": "40s (4 clips). Title overlay on first 2.5s as thumbnail. khas1416."
+  "notes": "40s (4 clips). Title overlay on first 2.5s as thumbnail. khas1416.",
+  "published_at": "2026-12-14 20:57 Africa/Casablanca"
  }
 ]
