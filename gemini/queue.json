@@ -109,13 +109,19 @@
   "id": "qoffa",
   "date": "2026-12-14",
   "slot": "12:00",
-  "status": "ready",
+  "status": "published_ig_fb_youtube; tiktok waiting_post_now",
   "publisher_note": "reserved by session_01Jmvht9HGP8JfF8vqX5qwYr (12:00 slot of 14/12). Do not produce or publish from another session.",
   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/qoffa.mp4",
   "title": "كل ليلة كتخرج الماكلة من الدار… فين؟ 😳",
   "caption": "عروسة وعزوزتها فدوار فالجبل… قصة بالدارجة المغربية على العائلة والاحترام 😳\nسلوى كل ليلة كتشوف لالة فاطنة خارجة بالقفة عامرة ماكلة.\nقررات تتبعها فالثلج… وما كانتش موجدة راسها لداكشي اللي غادي تشوف.\nوانت، واش عمرك ظلمتي شي حد من الظاهر؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #maroc #اكسبلور #العائلة #قصص_مغربية",
-  "results": {},
+  "results": {
+   "instagram": "ok media id 18106954043405906",
+   "facebook": "ok post 113613858378728_1127192670365765 (reel video id 1161867073476667)",
+   "youtube": "ok https://youtube.com/shorts/Iv5y8G0q858 (علني)",
+   "tiktok": "waiting_post_now (Picsart preview opened for @soul.comedy4)"
+  },
   "gemini_chat": "https://gemini.google.com/u/2/app/3c5586d62ebde1df",
-  "notes": "40s (4 clips). Files saved by the user; merged in the cloud."
+  "notes": "40s (4 clips). Files saved by the user; merged in the cloud.",
+  "published_at": "2026-12-14 11:57 Africa/Casablanca"
  }
 ]
