@@ -128,13 +128,19 @@
   "id": "daftar",
   "date": "2026-12-14",
   "slot": "18:00",
-  "status": "ready",
+  "status": "published_ig_fb_youtube; tiktok waiting_post_now",
   "publisher_note": "publishing from session_01Jmvht7vtFrPKeCqWtW3xeC at the user's request (14/12). Do not publish from another session.",
   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/daftar.mp4",
   "title": "سقط فالباك جوج مرات… وختو دارت حيلة 😳",
   "caption": "سقط فالباك جوج مرات وقرر يحبس… قصة بالدارجة المغربية على النجاح والكفاح والعائلة 😳\nحمزة قال ما خلقتش للقراية، وختو سلمى كل مرة كتجي عندو بتمرين ما فهمتوش.\nولكن نهار حل الدفتر ديالها… لقى حاجة ما توقعهاش.\nوانت، شكون اللي تاق فيك منين ما بقيتيش تايق فراسك؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #maroc #اكسبلور #النجاح #الباك",
   "gemini_chat": "https://gemini.google.com/u/2/app/671c164997390ec4",
-  "results": {},
-  "notes": "40s (4 clips). File read from the user's Downloads; brand name added in the cloud."
+  "results": {
+   "instagram": "ok media id 17914687320596184",
+   "facebook": "ok post 113613858378728_1127540460330986 (reel video id 2056072575068897)",
+   "youtube": "ok https://youtube.com/shorts/ZyFWCzItNWY (علني)",
+   "tiktok": "waiting_post_now (Picsart preview opened for @soul.comedy4)"
+  },
+  "notes": "40s (4 clips). File read from the user's Downloads; brand name added in the cloud.",
+  "published_at": "2026-12-14 18:13 Africa/Casablanca"
  }
 ]
