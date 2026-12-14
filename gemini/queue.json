@@ -123,5 +123,12 @@
   "gemini_chat": "https://gemini.google.com/u/2/app/3c5586d62ebde1df",
   "notes": "40s (4 clips). Files saved by the user; merged in the cloud.",
   "published_at": "2026-12-14 11:57 Africa/Casablanca"
+ },
+ {
+  "id": "daftar",
+  "date": "2026-12-14",
+  "slot": "18:00",
+  "status": "producing",
+  "publisher_note": "reserved by session_01JmvhtA56gHXbkubtuqarr7 (18:00 slot of 14/12). Do not produce or publish from another session."
  }
 ]
