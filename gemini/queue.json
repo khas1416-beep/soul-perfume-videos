@@ -92,5 +92,12 @@
    "tiktok": "waiting for the user's yes in chat"
   },
   "published_at": "2026-12-13 09:35 Africa/Casablanca (late: file received in the morning)"
+ },
+ {
+  "id": "kassa",
+  "date": "2026-12-13",
+  "slot": "00:00",
+  "status": "generating",
+  "publisher_note": "reserved by session_01Jmvht8NPSBVbSaZFXMrfKg (late run, Mon 14/12 morning). Do not produce or publish from another session."
  }
 ]
