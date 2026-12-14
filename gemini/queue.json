@@ -128,7 +128,13 @@
   "id": "daftar",
   "date": "2026-12-14",
   "slot": "18:00",
-  "status": "producing",
-  "publisher_note": "reserved by session_01JmvhtA56gHXbkubtuqarr7 (18:00 slot of 14/12). Do not produce or publish from another session."
+  "status": "waiting_file",
+  "publisher_note": "reserved by session_01JmvhtA56gHXbkubtuqarr7 (18:00 slot of 14/12). Do not produce or publish from another session.",
+  "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/daftar.mp4",
+  "title": "سقط فالباك جوج مرات… وختو دارت حيلة 😳",
+  "caption": "سقط فالباك جوج مرات وقرر يحبس… قصة بالدارجة المغربية على النجاح والكفاح والعائلة 😳\nحمزة قال ما خلقتش للقراية، وختو سلمى كل مرة كتجي عندو بتمرين ما فهمتوش.\nولكن نهار حل الدفتر ديالها… لقى حاجة ما توقعهاش.\nوانت، شكون اللي تاق فيك منين ما بقيتيش تايق فراسك؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #maroc #اكسبلور #النجاح #الباك",
+  "gemini_chat": "https://gemini.google.com/u/2/app/671c164997390ec4",
+  "results": {},
+  "notes": "40s (4 clips). Ready in Gemini; download clicked (Downloads folder access not granted), waiting for the file."
  }
 ]
