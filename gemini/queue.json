@@ -142,5 +142,13 @@
   },
   "notes": "40s (4 clips). File read from the user's Downloads; brand name added in the cloud.",
   "published_at": "2026-12-14 18:13 Africa/Casablanca"
+ },
+ {
+  "id": "sini",
+  "date": "2026-12-14",
+  "slot": "21:00",
+  "status": "producing",
+  "publisher_note": "reserved by session_01Jmvht7vtFrPKeCqWtW3xeC at the user's request (21:00 slot of 14/12). Do not produce or publish from another session.",
+  "results": {}
  }
 ]
