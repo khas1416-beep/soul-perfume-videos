@@ -165,12 +165,17 @@
   "id": "hassan",
   "date": "2026-12-15",
   "slot": "21:00",
-  "status": "publishing",
-  "results": {},
+  "status": "published_ig_fb_youtube_tiktok",
+  "results": {
+   "instagram": "ok media id 18392640184233607",
+   "facebook": "ok post 113613858378728_1128165580268474 (reel 2699268560520846)",
+   "youtube": "ok shorts QMT2BbifuaQ (علني)",
+   "tiktok": "ok published via Picsart (postId 6b210aa131654bf0b241263c)"
+  },
   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/hassan.mp4",
   "title": "خرج من هنا، ريحتك حوت! 😳",
   "caption": "طرد راجل كبير من المطعم بسباب ريحة الحوت… وما عرفش شكون هو.\nحسن مول المطعم زعق فشيخ بسيط كيبيع الحوت، ومن بعد جات ليه أمو بحقيقة قلبات كلشي.\nواش نتا عمرك نسيتي شي حد عاونك؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الكرامة #الوفاء",
   "notes": "74s: part1 40s (Pro) + part2 30s (khas) + 4s text end card; landscape source blurred-fit to 9:16; English name labels blurred.",
-  "published_at": null
+  "published_at": "2026-12-15 10:45 Africa/Casablanca"
  }
 ]
