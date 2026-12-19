@@ -209,5 +209,12 @@
     "slot": "21:00",
     "status": "blocked_limit",
     "notes": "Gemini video limit reached on both accounts. Plus (khas1416) resets 8:39 PM Morocco; Pro (abidmazari736) resets 9:02 PM Morocco. Both after 8:30 PM, so no video generated or published today. Cleaning type is paused per content_plan.md."
+  },
+  {
+    "id": "blocked_2026-12-19",
+    "date": "2026-12-19",
+    "slot": "21:00",
+    "status": "blocked_generation",
+    "notes": "Gemini (Pro abidmazari736) refused the first story (child in scene), then 'Extend the story' failed twice and scene 2 errored/refused 3 times; Plus account (khas1416) generated scene 2 but with different faces (no extension, no consistency). Only 2 clips (~20s, inconsistent characters, medicine-box text visible) so no coherent 36s+ story. Nothing published today."
   }
 ]
