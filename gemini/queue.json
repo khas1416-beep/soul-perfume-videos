@@ -221,12 +221,22 @@
     "id": "khout",
     "date": "2026-12-21",
     "slot": "21:00",
-    "status": "ready",
+    "status": "published_ig_fb_youtube_tiktok",
     "publisher_note": "reserved by session_01Jmvht9dHQQ2E6HYW8gsGPE (21:00 slot of 21/12). Do not produce or publish from another session.",
     "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/khout.mp4",
     "title": "«ما بقيتيش خويا!»… حتى هضرات الأم 🔑",
     "caption": "جوج خوت والساروت ديال دار العائلة… قصة بالدارجة المغربية على الورث والخوت والأم 🔑\nيونس تيقن بلي خوه باع أرض الوالد من وراه، وجاه معصب يحاسبو.\nولكن كاين سر واحد ما كانش فخبارو.\nوانت، شكون ظلمتي قبل ما تسمعو؟ 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الخوت #العائلة",
     "notes": "73s: 70s Veo (Pro abidmazari736 + khas1416) + 3s end card, 1080x1920. AI-generated.",
-    "results": {}
+    "results": {
+      "facebook": "ok page «سولو المجرب» 1454564277747589 post 1454564277747589_122102338707589593 (reel 1176589784734979)",
+      "instagram": "ok media id 18140710366780542",
+      "youtube": "ok https://youtube.com/shorts/5U-NRk-NcZA",
+      "tiktok": "ok published via Picsart (postId 6b2992922f2faee2419b8542)"
+    },
+    "published_at": "2026-12-21 20:57 Africa/Casablanca",
+    "gemini_chats": [
+      "https://gemini.google.com/u/1/app/db79e7f1c6dd8b43",
+      "https://gemini.google.com/app/73c318808a32b1d6"
+    ]
   }
 ]
