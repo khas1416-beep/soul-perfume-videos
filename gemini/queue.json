@@ -243,12 +243,18 @@
     "id": "oustad",
     "date": "2026-12-23",
     "slot": "21:00",
-    "status": "ready",
+    "status": "published_ig_youtube_tiktok_fb_blocked",
     "publisher_note": "reserved by session_01Jmvht2fx4reYgCTY2RS2fv (21:00 slot of 23/12). Do not produce or publish from another session.",
     "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/oustad.mp4",
     "title": "هاد الأستاذ؟ هو اللي سقطني! 🎓",
     "caption": "مدير شركة تفاجأ بأستاذو القديم واقف قدامو… الأستاذ اللي سقطو فالباك وبقا كيكرهو عشرين عام.\nشنو كان مخبي عليه؟ قصة بالدارجة المغربية على الأساتذة والوفاء.\nواش عندك أستاذ ما نسيتيهش؟ كتبو فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الأستاذ #الوفاء",
     "notes": "70s: 40s Veo (Pro abidmazari736, 4 clips extended) + 30s Veo (Plus khas1416, 3 clips extended, first frame ref). 1080x1920, loudnorm. AI-generated.",
-    "results": {}
+    "results": {
+      "instagram": "ok media id 18186312904442767",
+      "youtube": "ok https://youtube.com/shorts/-RUqCNJDNho",
+      "tiktok": "ok via Picsart postId 6b2c27c53893e6d7432592a1",
+      "facebook": "NOT published: Page 113613858378728 not available in Windsor (only 1454564277747589 configured); posting to that other page was blocked by auto mode"
+    },
+    "published_at": "2026-12-23 20:58 Africa/Casablanca"
   }
 ]
