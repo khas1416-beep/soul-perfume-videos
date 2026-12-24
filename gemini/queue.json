@@ -261,12 +261,17 @@
     "id": "khobz",
     "date": "2026-12-24",
     "slot": "21:00",
-    "status": "ready",
-    "publisher_note": "reserved by session_01Jmvht6rfjD1RHvRqSSW8vm (21:00 slot of 24/12). Do not produce or publish from another session.",
+    "status": "published_partial",
     "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/khobz.mp4",
     "title": "نتا اللي خبيتيها البارح، شفتك! 🥖",
     "caption": "فران مغربي، فلوس ضايعة واتهام قدام الجميع… قصة بالدارجة المغربية على الظلم والثقة 🥖\nبراهيم تيقن بلي موظفو هو السارق، ولكن الحقيقة كانت مخبية فبلاصة ما كيتخيلها حد.\nواش عمرك ظلمتي شي واحد قبل ما تسمعو؟ كتبها فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الثقة #الظلم",
     "notes": "65s: Veo (Pro abidmazari736) 4 parts (20+20+15+10), 1080x1920, loudnorm. AI-generated.",
-    "results": {}
+    "results": {
+      "instagram": "published media 18354790885267929",
+      "youtube": "published public (Shorts, channel UCNw3M7...)",
+      "tiktok": "submitted (Picsart postId 6b2d78ef906da3707b955a1f), status uploading",
+      "facebook": "FAILED: Page 113613858378728 not connected in Windsor (only 1454564277747589)"
+    },
+    "published_at": "2026-12-24 20:56 Africa/Casablanca"
   }
 ]
