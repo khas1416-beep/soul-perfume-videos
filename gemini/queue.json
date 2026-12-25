@@ -273,5 +273,13 @@
       "facebook": "FAILED: Page 113613858378728 not connected in Windsor (only 1454564277747589)"
     },
     "published_at": "2026-12-24 20:56 Africa/Casablanca"
+  },
+  {
+    "id": "kar",
+    "date": "2026-12-25",
+    "slot": "21:00",
+    "status": "in_production",
+    "publisher_note": "reserved by session_01Jmvht7t2d8a1HapdCnDQ8S (21:00 slot of 25/12). Do not produce or publish from another session.",
+    "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/kar.mp4"
   }
 ]
