@@ -278,11 +278,18 @@
     "id": "kar",
     "date": "2026-12-25",
     "slot": "21:00",
-    "status": "ready_waiting_2100",
+    "status": "published_partial",
     "publisher_note": "reserved by session_01Jmvht7t2d8a1HapdCnDQ8S (21:00 slot of 25/12). Do not produce or publish from another session.",
     "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/kar.mp4",
     "title": "نزل من الكار دابا! الكرسي ديال الحاجة 🚌",
     "caption": "سائق الكار طرد شاب مستعجل من مكانو قدام الناس… قصة بالدارجة المغربية على الاحترام 🚌\nشاب مسرع لمقابلة خدمة، وكرسي واحد غيبدل ليه كلشي. شنو كان مخبي ليه القدر؟\nواش عمرك عطيتي بلاصتك لشي واحد؟ كتبها فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الاحترام #الحافلة",
-    "notes": "50s: Veo (Pro abidmazari736) 5 clips x10s, 1080x1920 9:16, end card (moral+question). Pro hit video limit before final CTA clip. AI-generated."
+    "notes": "50s: Veo (Pro abidmazari736) 5 clips x10s, 1080x1920 9:16, end card (moral+question). Pro hit video limit before final CTA clip. AI-generated.",
+    "results": {
+      "instagram": "published media 18124501052003806",
+      "youtube": "published public Short fyKFzrY26vw",
+      "tiktok": "submitted (Picsart postId 6b2eca524a82066a8c4ed46e), uploading",
+      "facebook": "FAILED: Page 113613858378728 not connected in Windsor (only 1454564277747589)"
+    },
+    "published_at": "2026-12-25 20:56 Africa/Casablanca"
   }
 ]
