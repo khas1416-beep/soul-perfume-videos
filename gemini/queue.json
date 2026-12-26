@@ -291,5 +291,17 @@
       "facebook": "FAILED: Page 113613858378728 not connected in Windsor (only 1454564277747589)"
     },
     "published_at": "2026-12-25 20:56 Africa/Casablanca"
+  },
+  {
+    "id": "hanout",
+    "date": "2026-12-26",
+    "slot": "21:00",
+    "status": "ready",
+    "publisher_note": "reserved by session_01JmvhtBAFXBKUJJ7M8rrEFL (21:00 slot of 26/12). Do not produce or publish from another session.",
+    "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/hanout.mp4",
+    "title": "بلا فلوس؟ هز صاكك وخرج! 🛒",
+    "caption": "بياع الحانوت طرد زبونة قدام الناس… قصة بالدارجة المغربية على الكرامة والوفاء 🛒\nسميرة جابت معاها ورقة قديمة، وسي حمد ما كان عارف شنو كاتخبي.\nواش عمرك حقرتي شي واحد وطلع ليك ليه فضل؟ كتبها فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الحانوت #الكرامة",
+    "notes": "60s: Veo 9:16 720x1280. Pro (abidmazari736) 4x10s extended chain; Plus (khas1416) 2x10s with last-frame reference, stitched with ffmpeg. Surprise at ~36s.",
+    "results": {}
   }
 ]
