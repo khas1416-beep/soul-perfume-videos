@@ -313,12 +313,17 @@
   "id": "khayat",
   "date": "2026-12-27",
   "slot": "21:00",
-  "status": "ready_to_publish",
+  "status": "published_ig_fb_youtube_tiktok",
   "publisher_note": "reserved by session_01Jmvht6cYBAFK93GCJjPdSb (21:00 slot of 27/12). Do not produce or publish from another session.",
   "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/khayat.mp4",
   "title": "خسرتي ليا القفطان! غادي نشكيك فالمحكمة 🧵",
   "caption": "خياط مغربي وزبونة غاضبة وقفطان مقطوع قدام الناس… قصة بالدارجة المغربية على الظلم والحكم المستعجل 🧵\nالزبونة تيقنات بلي الخياط خسر ليها القفطان، ولكن كاين شي حاجة مخبية فالبطانة ما كانت فبالها.\nشكون ظلمتي وما اعتذرتيش ليه؟ كتبها فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الخياط #القفطان",
   "notes": "45s: Veo 9:16 720x1280 (ffprobe verified), Pro abidmazari736, 5-clip extended chain (41s) + 4s end card (moral+question). Hit Pro video limit (renews 12:02 AM 28/12) before spoken CTA clip.",
-  "results": {}
+  "results": {
+   "facebook": "published Reel on page 1454564277747589, post 1454564277747589_122108081529589593",
+   "instagram": "published media 18136086625627548 (AI label)",
+   "youtube": "published public Short (channel UCNw3M7...), verified in /videos/short",
+   "tiktok": "published, postId 6b316d7ffade7ba119cc2cd9"
+  }
  }
 ]
