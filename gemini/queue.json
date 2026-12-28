@@ -330,7 +330,11 @@
   "id": "hallaq",
   "date": "2026-12-28",
   "slot": "21:00",
-  "status": "in_progress",
-  "publisher_note": "reserved by session_01Jmvht92tx6Yo6948Shov3S (21:00 slot of 28/12). Do not produce or publish from another session."
+  "status": "ready",
+  "publisher_note": "reserved by session_01Jmvht92tx6Yo6948Shov3S (21:00 slot of 28/12). Do not produce or publish from another session.",
+  "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/hallaq.mp4",
+  "title": "بلا فلوس ما كاين حلاقة! خرج من هنا 💈",
+  "caption": "حلاق شاب وراجل كبير بلا فلوس… قصة بالدارجة المغربية على الاحترام وعدم الحكم من الشكل 💈\nالحلاق طرد الشيباني، ولكن الورقة اللي خرج من الجيب غيرات كلشي.\nواش عمرك حكمتي على شي واحد من شكلو وغلطتي؟ كتبها فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الحلاق #الاحترام",
+  "notes": "60s: Veo 9:16 720x1280. Pro abidmazari736 4x10s extended chain (40s), hit Pro limit; Plus khas1416 2x10s (scene 2 with spoken moral + CTA), stitched with ffmpeg."
  }
 ]
