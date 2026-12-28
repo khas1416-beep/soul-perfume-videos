@@ -325,5 +325,12 @@
    "youtube": "published public Short (channel UCNw3M7...), verified in /videos/short",
    "tiktok": "published, postId 6b316d7ffade7ba119cc2cd9"
   }
+ },
+ {
+  "id": "hallaq",
+  "date": "2026-12-28",
+  "slot": "21:00",
+  "status": "in_progress",
+  "publisher_note": "reserved by session_01Jmvht92tx6Yo6948Shov3S (21:00 slot of 28/12). Do not produce or publish from another session."
  }
 ]
