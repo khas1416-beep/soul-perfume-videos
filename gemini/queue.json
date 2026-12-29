@@ -351,13 +351,26 @@
     "title": "«ما كنعرفوش!» قالتها على باها قدام الناس 😢",
     "caption": "نكرات باها قدام الحارس، ومن بعد ثلاث أيام تحط ملفو قدامها… قصة بالدارجة المغربية على الوالدين 😢\nإيدر جا غير باش يعطيها الخبز اللي كانت كتبغيه، وهي قالت «ما كنعرفوش».\n\nكون كنتي بلاصتها، واش تسني؟ سجل الفيديو وبارطاجيه 👇\nالقصة كاملة (10 دقائق) فيوتيوب: سي العربي شو",
     "hashtags": "#المغرب #قصص_مغربية #اكسبلور #الوالدين #قصص_بالدارجة",
-    "status": "ready",
+    "status": "published",
     "publisher_note": "Reserved for 29/12 21:00 by the long-story chat (Abdullah agreed). That chat publishes it itself on all 4 platforms. Do not make or publish another video for this slot.",
     "results": {
       "youtube": {
-        "status": "scheduled",
-        "at": "2026-12-29 21:00 Africa/Casablanca",
+        "status": "published",
         "url": "https://youtube.com/shorts/q11pYLNhaDQ"
+      },
+      "instagram": {
+        "status": "published",
+        "media_id": "18662464465032347"
+      },
+      "facebook": {
+        "status": "published",
+        "page": "1454564277747589",
+        "video_id": "1734411027908747",
+        "post_id": "1454564277747589_122109522309589593"
+      },
+      "tiktok": {
+        "status": "published",
+        "note": "Windsor reported success without a post id; not seen on TikTok itself. Do not repost without checking."
       }
     }
   }
