@@ -381,9 +381,14 @@
     "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/taxi_shanta.mp4",
     "title": "«سرقتيها مني آ الحاج!» قالتها للطاكسي 🚕",
     "caption": "سائق طاكسي مغربي وزبونة غاضبة وشنطة ضايعة… قصة بالدارجة المغربية على الظن والظلم 🚕\nالزبونة تيقنات بلي السائق سرق ليها الشنطة، ولكن الحقيقة اللي كانت عند الحاج غيرات كلشي.\nواش عمرك ظلمتي شي واحد بلا ما تتأكد؟ كتبها فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الطاكسي #الظلم",
-    "status": "ready",
+    "status": "published_fb_youtube_tiktok_ig_failed",
     "publisher_note": "Reserved for 30/12 21:00 by session_01Jmvht8Qxi5TFdQsKhLi3Hy. Do not produce or publish from another session.",
     "notes": "60s: Veo 9:16 720x1280 (ffprobe verified, upscaled 1080x1920 by title card). Pro abidmazari736: clip1 (10s) + extended chain clips 2-5 (40s); Pro limit hit; Plus khas1416: closing CTA clip (10s). Stitched with ffmpeg.",
-    "results": {}
+    "results": {
+      "facebook": "published Reel page 1454564277747589, post 1454564277747589_122110066755589593",
+      "youtube": "published public Short https://youtube.com/shorts/A_GHC7kYZNw",
+      "tiktok": "submitted via Picsart postId 6b3561d415f9863ba4e51948, status uploading",
+      "instagram": "FAILED: Windsor IG token invalidated (password/security change). Needs reconnect; not posted."
+    }
   }
 ]
