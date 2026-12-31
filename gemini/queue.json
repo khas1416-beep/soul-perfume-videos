@@ -398,8 +398,14 @@
     "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/harbor_hajj.mp4",
     "title": "«نوض من هنا آ الحاج!» صرخات فالميناء ⚓",
     "caption": "مؤثرة تصور فالميناء وصياد شيخ كيطلب منها تبعد… قصة بالدارجة المغربية على الظن والامتنان ⚓\nكانت كتظن بلي كيعاديها، ولكن اللي وقع من فوق راسها غير كلشي.\nواش عمرك ظلمتي شي واحد كان كيحميك؟ كتبها فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الميناء #الامتنان",
-    "status": "ready",
-    "publisher_note": "Reserved for 31/12 21:00 by session_01Jmvht8Kr1pUnj7q4Tfdbzc scheduled run. Do not produce or publish from another session.",
-    "notes": "45s: Veo 9:16 720x1280 (ffprobe verified). Pro abidmazari736 5-clip chain 40s, Pro limit hit (renews 11:02 PM), Plus khas1416 video disabled too. Added 5.5s end card with moral + question."
+    "status": "published_fb_youtube_tiktok_ig_failed",
+    "publisher_note": "Reserved for 31/12 21:00 by scheduled run. Do not produce or publish from another session.",
+    "notes": "45s: Veo 9:16 720x1280 (ffprobe verified). Pro abidmazari736 5-clip chain 40s, Pro limit hit (renews 11:02 PM), Plus khas1416 video disabled too. Added 5.5s end card with moral + question.",
+    "results": {
+      "facebook": "published Reel page 1454564277747589, post 1454564277747589_122110541763589593",
+      "youtube": "published public Short on UCNw3M7... verified in /videos/short (علني)",
+      "tiktok": "submitted via Picsart postId 6b36b3476911d2d95cfb6dce, status uploading",
+      "instagram": "FAILED: Windsor IG token invalidated. Needs reconnect; not posted."
+    }
   }
 ]
