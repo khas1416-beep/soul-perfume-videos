@@ -390,5 +390,16 @@
       "tiktok": "submitted via Picsart postId 6b3561d415f9863ba4e51948, status uploading",
       "instagram": "FAILED: Windsor IG token invalidated (password/security change). Needs reconnect; not posted."
     }
+  },
+  {
+    "id": "harbor_hajj",
+    "date": "2026-12-31",
+    "slot": "21:00",
+    "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/harbor_hajj.mp4",
+    "title": "«نوض من هنا آ الحاج!» صرخات فالميناء ⚓",
+    "caption": "مؤثرة تصور فالميناء وصياد شيخ كيطلب منها تبعد… قصة بالدارجة المغربية على الظن والامتنان ⚓\nكانت كتظن بلي كيعاديها، ولكن اللي وقع من فوق راسها غير كلشي.\nواش عمرك ظلمتي شي واحد كان كيحميك؟ كتبها فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #الميناء #الامتنان",
+    "status": "ready",
+    "publisher_note": "Reserved for 31/12 21:00 by session_01Jmvht8Kr1pUnj7q4Tfdbzc scheduled run. Do not produce or publish from another session.",
+    "notes": "45s: Veo 9:16 720x1280 (ffprobe verified). Pro abidmazari736 5-clip chain 40s, Pro limit hit (renews 11:02 PM), Plus khas1416 video disabled too. Added 5.5s end card with moral + question."
   }
 ]
