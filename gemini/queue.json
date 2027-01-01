@@ -413,7 +413,11 @@
   "date": "2027-01-01",
   "slot": "21:00",
   "title": "خسرتي ليا القفطان ديال العرس! 👗",
-  "status": "in_progress",
-  "publisher_note": "Reserved for 01/01 21:00 by scheduled run. Do not produce or publish from another session."
+  "status": "ready",
+  "publisher_note": "Reserved for 01/01 21:00 by scheduled run. Do not produce or publish from another session.",
+  "url": "https://raw.githubusercontent.com/khas1416-beep/soul-perfume-videos/main/gemini/wedding_tea.mp4",
+  "caption": "قفطان العرس تبقع بالأتاي… والأم ما خلات حد يهدأ، حتى بان شكون هاد الولد 😳\nشوف كيفاش قلبات الموازين فالعرس، وشنو كانت العبرة.\nواش عمرك حكرتي شي واحد بلا ما تعرفو؟ كتبها فالتعليقات 👇\nسجل الفيديو وبارطاجيه\n\n#المغرب #قصص_مغربية #اكسبلور #عرس #الحكرة",
+  "notes": "46.5s: Veo 9:16 720x1280 (ffprobe), 41s chain on Pro abidmazari736 (limit hit, renews Jan 2) + 5.5s end card (moral+question). Faces at 0.5s verified.",
+  "results": {}
  }
 ]
